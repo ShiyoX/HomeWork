@@ -1,0 +1,142 @@
+[
+  {
+    "image_name": "DSC_0064_JPG.rf.99545c79745bea23ffd91174184cb720",
+    "image_path": "C:\\Users\\10536\\Desktop\\图像处理大作业\\final year car paint defect.v1i.yolov8\\train\\images\\DSC_0064_JPG.rf.99545c79745bea23ffd91174184cb720.jpg",
+    "statistics": {
+      "total_components": 3,
+      "valid_components": 3,
+      "defect_pixels": 340870,
+      "defect_ratio": 0.8322021484375
+    },
+    "iou": 0.04108675625484376,
+    "mask_path": "segmentation_results\\masks\\DSC_0064_JPG.rf.99545c79745bea23ffd91174184cb720_mask.png",
+    "overlay_path": "segmentation_results\\overlays\\DSC_0064_JPG.rf.99545c79745bea23ffd91174184cb720_overlay.jpg",
+    "comparison_path": "segmentation_results\\comparisons\\DSC_0064_JPG.rf.99545c79745bea23ffd91174184cb720_comparison.jpg"
+  },
+  {
+    "image_name": "DSC_0233_JPG.rf.6c7032284d2b97983421041c248d06ca",
+    "image_path": "C:\\Users\\10536\\Desktop\\图像处理大作业\\final year car paint defect.v1i.yolov8\\train\\images\\DSC_0233_JPG.rf.6c7032284d2b97983421041c248d06ca.jpg",
+    "statistics": {
+      "total_components": 44,
+      "valid_components": 44,
+      "defect_pixels": 292382,
+      "defect_ratio": 0.7138232421875
+    },
+    "iou": 0.0,
+    "mask_path": "segmentation_results\\masks\\DSC_0233_JPG.rf.6c7032284d2b97983421041c248d06ca_mask.png",
+    "overlay_path": "segmentation_results\\overlays\\DSC_0233_JPG.rf.6c7032284d2b97983421041c248d06ca_overlay.jpg",
+    "comparison_path": "segmentation_results\\comparisons\\DSC_0233_JPG.rf.6c7032284d2b97983421041c248d06ca_comparison.jpg"
+  },
+  {
+    "image_name": "DSC_0279_JPG.rf.7dfeed54c865dc2bbbb094bbfbf4e648",
+    "image_path": "C:\\Users\\10536\\Desktop\\图像处理大作业\\final year car paint defect.v1i.yolov8\\train\\images\\DSC_0279_JPG.rf.7dfeed54c865dc2bbbb094bbfbf4e648.jpg",
+    "statistics": {
+      "total_components": 65,
+      "valid_components": 65,
+      "defect_pixels": 265900,
+      "defect_ratio": 0.649169921875
+    },
+    "iou": 0.2721426529400492,
+    "mask_path": "segmentation_results\\masks\\DSC_0279_JPG.rf.7dfeed54c865dc2bbbb094bbfbf4e648_mask.png",
+    "overlay_path": "segmentation_results\\overlays\\DSC_0279_JPG.rf.7dfeed54c865dc2bbbb094bbfbf4e648_overlay.jpg",
+    "comparison_path": "segmentation_results\\comparisons\\DSC_0279_JPG.rf.7dfeed54c865dc2bbbb094bbfbf4e648_comparison.jpg"
+  },
+  {
+    "image_name": "DSC_0074_JPG.rf.8f4c4250ba3b1ea36490c35a6e372397",
+    "image_path": "C:\\Users\\10536\\Desktop\\图像处理大作业\\final year car paint defect.v1i.yolov8\\train\\images\\DSC_0074_JPG.rf.8f4c4250ba3b1ea36490c35a6e372397.jpg",
+    "statistics": {
+      "total_components": 34,
+      "valid_components": 34,
+      "defect_pixels": 259477,
+      "defect_ratio": 0.63348876953125
+    },
+    "iou": 0.15653941043696054,
+    "mask_path": "segmentation_results\\masks\\DSC_0074_JPG.rf.8f4c4250ba3b1ea36490c35a6e372397_mask.png",
+    "overlay_path": "segmentation_results\\overlays\\DSC_0074_JPG.rf.8f4c4250ba3b1ea36490c35a6e372397_overlay.jpg",
+    "comparison_path": "segmentation_results\\comparisons\\DSC_0074_JPG.rf.8f4c4250ba3b1ea36490c35a6e372397_comparison.jpg"
+  },
+  {
+    "image_name": "DSC_0046_JPG.rf.bd265113c1b32c12d79ec188ba57dd60",
+    "image_path": "C:\\Users\\10536\\Desktop\\图像处理大作业\\final year car paint defect.v1i.yolov8\\train\\images\\DSC_0046_JPG.rf.bd265113c1b32c12d79ec188ba57dd60.jpg",
+    "statistics": {
+      "total_components": 3,
+      "valid_components": 3,
+      "defect_pixels": 327607,
+      "defect_ratio": 0.79982177734375
+    },
+    "iou": 0.040612861851381306,
+    "mask_path": "segmentation_results\\masks\\DSC_0046_JPG.rf.bd265113c1b32c12d79ec188ba57dd60_mask.png",
+    "overlay_path": "segmentation_results\\overlays\\DSC_0046_JPG.rf.bd265113c1b32c12d79ec188ba57dd60_overlay.jpg",
+    "comparison_path": "segmentation_results\\comparisons\\DSC_0046_JPG.rf.bd265113c1b32c12d79ec188ba57dd60_comparison.jpg"
+  },
+  {
+    "image_name": "DSC_0059_JPG.rf.9b9367d68aca06f0950991c3d9bb8010",
+    "image_path": "C:\\Users\\10536\\Desktop\\图像处理大作业\\final year car paint defect.v1i.yolov8\\train\\images\\DSC_0059_JPG.rf.9b9367d68aca06f0950991c3d9bb8010.jpg",
+    "statistics": {
+      "total_components": 137,
+      "valid_components": 136,
+      "defect_pixels": 208228,
+      "defect_ratio": 0.508369140625
+    },
+    "iou": 0.013613270833918096,
+    "mask_path": "segmentation_results\\masks\\DSC_0059_JPG.rf.9b9367d68aca06f0950991c3d9bb8010_mask.png",
+    "overlay_path": "segmentation_results\\overlays\\DSC_0059_JPG.rf.9b9367d68aca06f0950991c3d9bb8010_overlay.jpg",
+    "comparison_path": "segmentation_results\\comparisons\\DSC_0059_JPG.rf.9b9367d68aca06f0950991c3d9bb8010_comparison.jpg"
+  },
+  {
+    "image_name": "DSC_0020_JPG.rf.8f6f260fc3dd583b7deaa87a0fcab131",
+    "image_path": "C:\\Users\\10536\\Desktop\\图像处理大作业\\final year car paint defect.v1i.yolov8\\train\\images\\DSC_0020_JPG.rf.8f6f260fc3dd583b7deaa87a0fcab131.jpg",
+    "statistics": {
+      "total_components": 14,
+      "valid_components": 14,
+      "defect_pixels": 274039,
+      "defect_ratio": 0.66904052734375
+    },
+    "iou": 0.038397460190342715,
+    "mask_path": "segmentation_results\\masks\\DSC_0020_JPG.rf.8f6f260fc3dd583b7deaa87a0fcab131_mask.png",
+    "overlay_path": "segmentation_results\\overlays\\DSC_0020_JPG.rf.8f6f260fc3dd583b7deaa87a0fcab131_overlay.jpg",
+    "comparison_path": "segmentation_results\\comparisons\\DSC_0020_JPG.rf.8f6f260fc3dd583b7deaa87a0fcab131_comparison.jpg"
+  },
+  {
+    "image_name": "DSC_0133_JPG.rf.77848d7055d95d1263648ed11ee13554",
+    "image_path": "C:\\Users\\10536\\Desktop\\图像处理大作业\\final year car paint defect.v1i.yolov8\\train\\images\\DSC_0133_JPG.rf.77848d7055d95d1263648ed11ee13554.jpg",
+    "statistics": {
+      "total_components": 195,
+      "valid_components": 195,
+      "defect_pixels": 172781,
+      "defect_ratio": 0.42182861328125
+    },
+    "iou": 0.09470045497293038,
+    "mask_path": "segmentation_results\\masks\\DSC_0133_JPG.rf.77848d7055d95d1263648ed11ee13554_mask.png",
+    "overlay_path": "segmentation_results\\overlays\\DSC_0133_JPG.rf.77848d7055d95d1263648ed11ee13554_overlay.jpg",
+    "comparison_path": "segmentation_results\\comparisons\\DSC_0133_JPG.rf.77848d7055d95d1263648ed11ee13554_comparison.jpg"
+  },
+  {
+    "image_name": "DSC_0024_JPG.rf.02519995d148ac947b54b78af217be0c",
+    "image_path": "C:\\Users\\10536\\Desktop\\图像处理大作业\\final year car paint defect.v1i.yolov8\\train\\images\\DSC_0024_JPG.rf.02519995d148ac947b54b78af217be0c.jpg",
+    "statistics": {
+      "total_components": 52,
+      "valid_components": 52,
+      "defect_pixels": 251457,
+      "defect_ratio": 0.61390869140625
+    },
+    "iou": 0.016725832338453997,
+    "mask_path": "segmentation_results\\masks\\DSC_0024_JPG.rf.02519995d148ac947b54b78af217be0c_mask.png",
+    "overlay_path": "segmentation_results\\overlays\\DSC_0024_JPG.rf.02519995d148ac947b54b78af217be0c_overlay.jpg",
+    "comparison_path": "segmentation_results\\comparisons\\DSC_0024_JPG.rf.02519995d148ac947b54b78af217be0c_comparison.jpg"
+  },
+  {
+    "image_name": "DSC_0072_JPG.rf.ab73e9507bf64551de62deaa57be1f79",
+    "image_path": "C:\\Users\\10536\\Desktop\\图像处理大作业\\final year car paint defect.v1i.yolov8\\train\\images\\DSC_0072_JPG.rf.ab73e9507bf64551de62deaa57be1f79.jpg",
+    "statistics": {
+      "total_components": 47,
+      "valid_components": 47,
+      "defect_pixels": 256354,
+      "defect_ratio": 0.6258642578125
+    },
+    "iou": 0.14910121834422707,
+    "mask_path": "segmentation_results\\masks\\DSC_0072_JPG.rf.ab73e9507bf64551de62deaa57be1f79_mask.png",
+    "overlay_path": "segmentation_results\\overlays\\DSC_0072_JPG.rf.ab73e9507bf64551de62deaa57be1f79_overlay.jpg",
+    "comparison_path": "segmentation_results\\comparisons\\DSC_0072_JPG.rf.ab73e9507bf64551de62deaa57be1f79_comparison.jpg"
+  }
+]
